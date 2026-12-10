@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taxi Alicante Aeropuerto · Reserva por WhatsApp</title>
+
+<meta name="description" content="Taxi en Alicante: viajes por la ciudad, traslados al aeropuerto Alicante-Elche y viajes a Benidorm, Elche y toda la provincia. Llama al 637 220 053 o reserva por WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1450d2">
+<link rel="canonical" href="https://davidcarrasco1212-source.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Taxi Alicante Aeropuerto · Taxi en Alicante y al aeropuerto">
+<meta property="og:description" content="Viajes por Alicante, traslados al aeropuerto y a toda la provincia. Llama o reserva por WhatsApp: 637 220 053.">
+<meta property="og:url" content="https://davidcarrasco1212-source.github.io/">
+<meta name="geo.region" content="ES-A">
+<meta name="geo.placename" content="Alicante">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231450d2'/%3E%3Cpath d='M7 19l2-6a2 2 0 0 1 2-1.4h10a2 2 0 0 1 2 1.4l2 6v4h-3v-2H10v2H7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "@id": "https://davidcarrasco1212-source.github.io/#taxi",
+  "name": "Taxi Alicante Aeropuerto",
+  "description": "Taxi con licencia en Alicante: viajes urbanos, traslados al aeropuerto de Alicante-Elche Miguel Hernández y viajes desde Alicante a toda la provincia. Reserva por teléfono o WhatsApp.",
+  "url": "https://davidcarrasco1212-source.github.io/",
+  "telephone": "+34637220053",
+  "areaServed": ["Alicante","Playa de San Juan","San Juan de Alicante","San Vicente del Raspeig","Mutxamel","El Campello","Aeropuerto de Alicante-Elche Miguel Hernández","Elche","Santa Pola","Villajoyosa","Benidorm","Elda","Petrer","Novelda","Alcoy","Torrevieja","Altea","Calpe"],
+  "provider": {"@type": "LocalBusiness", "name": "Taxi Alicante Aeropuerto", "telephone": "+34637220053", "url": "https://davidcarrasco1212-source.github.io/", "priceRange": "€€", "address": {"@type": "PostalAddress", "addressLocality": "Alicante", "addressRegion": "Alicante", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3452, "longitude": -0.4810}},
+  "availableLanguage": ["es","en"]
+}
+</script>
+<style>
+/* Layout: blue-and-white identity. Split hero (pitch + booking card), then service tiles, zones, towns, steps, FAQ. Single light look by design. */
+:root{
+  --bg:#ffffff; --soft:#f1f5fd; --line:#dbe4f3; --ink:#0c1a33; --muted:#53627c;
+  --blue:#1450d2; --blue-deep:#0a2f7a; --blue-ink:#ffffff; --sky:#e3ecff; --wa:#12894a;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+img{max-width:100%}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--blue);color:#fff}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:-.02em;line-height:1}
+.brand small{display:block;font:600 .7rem var(--mono);color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:6px 10px;font:600 .78rem var(--mono);color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.top .call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--blue);color:#fff;font-weight:700;padding:9px 14px;border-radius:10px;font-size:.95rem}
+@media (max-width:560px){.top .call span{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--soft) 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;padding-block:44px 52px;align-items:start}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:28px;padding-block:28px 36px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);background:var(--sky);padding:6px 10px;border-radius:999px}
+.hero h1{font-size:clamp(2.3rem,6.2vw,4rem);font-weight:800;margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:1.1rem;color:var(--muted);max-width:34em;margin:16px 0 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:12px;font:700 1rem var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn-blue{background:var(--blue);color:var(--blue-ink)}
+.btn-blue:hover{background:var(--blue-deep)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:var(--bg);color:var(--blue);border:1.5px solid var(--blue)}
+.phone{font:700 1.02rem var(--mono);letter-spacing:.02em;user-select:all;white-space:nowrap}
+.phone-line{margin-top:14px;color:var(--muted);font-size:.95rem}
+.trust{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;max-width:520px}
+.trust li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:.95rem;min-width:0}
+.trust svg{flex:none;color:var(--blue);margin-top:2px}
+@media (max-width:420px){.trust{grid-template-columns:1fr}}
+
+/* booking card */
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px -22px rgba(10,47,122,.35);padding:22px;min-width:0}
+.card h2{font-size:1.35rem}
+.card .sub{color:var(--muted);font-size:.92rem;margin:4px 0 16px}
+form{display:grid;gap:14px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:var(--soft);padding:5px;border-radius:12px}
+@media (max-width:480px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.svc input{position:absolute;opacity:0;pointer-events:none}
+.svc label{display:block;text-align:center;padding:9px 4px;border-radius:9px;cursor:pointer;font-weight:700;font-size:.86rem;line-height:1.2;color:var(--muted)}
+.svc input:checked+label{background:var(--bg);color:var(--blue);box-shadow:0 1px 3px rgba(12,26,51,.15)}
+.svc input:focus-visible+label{outline:3px solid var(--blue)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.field{display:grid;gap:5px;min-width:0}
+.field>label{font-size:.8rem;font-weight:700;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;min-height:48px}
+.field textarea{min-height:72px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--sky)}
+.hint{font-size:.78rem;color:var(--muted)}
+.check{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+.check input{width:20px;height:20px;accent-color:var(--blue)}
+.err{color:#b42318;font-weight:700;font-size:.9rem}
+.result{border:1.5px solid var(--wa);border-radius:14px;padding:14px;display:grid;gap:10px;background:#effaf3}
+.result pre{margin:0;white-space:pre-wrap;word-break:break-word;font:500 .82rem var(--mono);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:220px;overflow:auto}
+.result .acts{display:flex;flex-wrap:wrap;gap:8px}
+.ref{font:700 .9rem var(--mono);color:var(--blue-deep)}
+
+/* sections */
+section.band{padding-block:64px}
+section.band.alt{background:var(--soft);border-block:1px solid var(--line)}
+.kicker{font:700 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.h2{font-size:clamp(1.8rem,4.2vw,2.6rem);font-weight:800;margin-top:8px}
+.intro{color:var(--muted);max-width:44em;margin:10px 0 0;font-size:1.04rem}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:30px}
+.tile{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:8px;align-content:start;min-width:0}
+.tile .ic{width:44px;height:44px;border-radius:12px;background:var(--sky);color:var(--blue);display:grid;place-items:center}
+.tile h3{font-size:1.15rem;font-weight:700;margin-top:4px}
+.tile p{margin:0;color:var(--muted);font-size:.96rem}
+.tile button{all:unset;cursor:pointer;color:var(--blue);font-weight:700;font-size:.94rem;margin-top:4px}
+.tile button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+
+.zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+@media (max-width:820px){.zone{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:var(--bg);border:1.5px solid var(--blue);color:var(--blue-deep);font-weight:700;padding:8px 12px;border-radius:999px;font-size:.92rem}
+.board{background:var(--blue-deep);color:#fff;border-radius:16px;overflow:hidden;min-width:0}
+.board-head{display:flex;justify-content:space-between;padding:12px 16px;font:700 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;background:var(--blue)}
+.board-scroll{overflow-x:auto}
+.board table{width:100%;border-collapse:collapse;font:500 .9rem var(--mono);font-variant-numeric:tabular-nums;min-width:360px}
+.board th{text-align:left;font-weight:500;color:#a9c0ee;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:12px 16px 6px}
+.board td{padding:11px 16px;border-top:1px solid rgba(255,255,255,.12)}
+.board td.d{font-weight:700}
+.board-note{padding:10px 16px 14px;font:500 .78rem var(--body);color:#c6d6f6;border-top:1px solid rgba(255,255,255,.12)}
+
+.towns{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:26px}
+.towns button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);min-width:0}
+.towns b{font-weight:700;min-width:0}
+.towns span{font:500 .82rem var(--mono);color:var(--muted);white-space:nowrap}
+.towns button:hover{border-color:var(--blue)}
+.towns button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;gap:6px;align-content:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font:700 1rem var(--mono)}
+.steps b{font-size:1.05rem}
+.steps span{color:var(--muted);font-size:.96rem}
+
+.faq{margin-top:22px;max-width:820px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.04rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:700 1.2rem var(--mono);color:var(--blue)}
+details[open] summary::after{content:"−"}
+details p{margin:8px 0 0;color:var(--muted);max-width:64ch}
+
+.cta-band{background:var(--blue);color:#fff}
+.cta-band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-block:36px}
+.cta-band h2{font-size:clamp(1.5rem,3.6vw,2.1rem)}
+.cta-band .btn-white{background:#fff;color:var(--blue-deep)}
+.cta-band .btn-ghost{background:transparent;color:#fff;border:1.5px solid #fff}
+
+footer{background:var(--ink);color:#c5cfdf;font-size:.9rem}
+footer .wrap{display:grid;gap:8px;padding-block:28px}
+footer strong{color:#fff}
+footer a{color:#9cbcff}
+
+.mbar{display:none}
+@media (max-width:680px){
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--bg);border-top:1px solid var(--line);
+    padding:8px max(12px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+  .mbar .btn{min-height:48px;font-size:.95rem;padding:10px}
+  footer{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:transform .12s,background .15s}.btn:active{transform:scale(.98)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Taxi Alicante Aeropuerto">
+      <span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M5 15l1.6-4.6A2 2 0 0 1 8.5 9h7a2 2 0 0 1 1.9 1.4L19 15v4h-2.2v-1.6H7.2V19H5zm2.2-.6h9.6l-1-3H8.2zM9 5h6v2.6H9z"/></svg></span>
+      <span><b>Taxi Alicante</b><small>Aeropuerto</small></span>
+    </a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="call js-tel" href="tel:+34637220053"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="js-phone">637 220 053</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-i18n="eyebrow">Taxi con licencia · Alicante</span>
+      <h1><span data-i18n="h1a">Tu taxi en Alicante</span> <em data-i18n="h1b">y al aeropuerto</em></h1>
+      <p class="lead" data-i18n="lead">Viajes por la ciudad, traslados al aeropuerto de Alicante-Elche y viajes a Benidorm, Elche y toda la provincia. Llámanos o reserva en un minuto por WhatsApp.</p>
+      <div class="ctas">
+        <a class="btn btn-blue js-tel" href="tel:+34637220053"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-i18n="callNow">Llamar ahora</span></a>
+        <a class="btn btn-wa js-wa" href="https://wa.me/34637220053" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.4-.7-2.9-1.2-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a>
+      </div>
+      <p class="phone-line"><span data-i18n="phoneLbl">Teléfono y WhatsApp:</span> <span class="phone js-phone">637 220 053</span></p>
+      <ul class="trust">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-i18n="t1">Taxi con licencia y taxímetro</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-i18n="t2">Seguimos tu vuelo</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-i18n="t3">Confirmación por WhatsApp</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-i18n="t4">Pago en el taxi: efectivo o tarjeta</span></li>
+      </ul>
+    </div>
+
+    <div class="card" id="reservar">
+      <h2 data-i18n="bookTitle">Reserva tu taxi</h2>
+      <p class="sub" data-i18n="bookSub">Rellena los datos y te llega la reserva por WhatsApp. Te contestamos para confirmarla.</p>
+      <form id="f" novalidate>
+        <div class="svc" role="radiogroup" aria-label="Servicio">
+          <div><input type="radio" name="svc" id="svc-city" value="city" checked><label for="svc-city" data-i18n="svcCity">Por Alicante</label></div>
+          <div><input type="radio" name="svc" id="svc-from" value="from"><label for="svc-from" data-i18n="svcFrom">Desde aeropuerto</label></div>
+          <div><input type="radio" name="svc" id="svc-to" value="to"><label for="svc-to" data-i18n="svcTo">Al aeropuerto</label></div>
+          <div><input type="radio" name="svc" id="svc-prov" value="prov"><label for="svc-prov" data-i18n="svcProv">Otra ciudad</label></div>
+        </div>
+
+        <div class="field" id="f-zone"><label for="zone" id="zone-l">Municipio</label>
+          <select id="zone">
+            <option value="" data-i18n="pickZone">Elige el municipio</option>
+            <option>Alicante</option><option>Playa de San Juan</option><option>San Juan de Alicante</option><option>San Vicente del Raspeig</option><option>Mutxamel</option><option>El Campello</option>
+          </select>
+          <span class="hint" id="zone-h"></span>
+        </div>
+        <div class="field" id="f-city" hidden><label for="city" data-i18n="city">Ciudad de destino</label>
+          <select id="city">
+            <option value="" data-i18n="pickCity">Elige una ciudad</option>
+            <option>Alcoy</option><option>Altea</option><option>Benidorm</option><option>Calpe</option><option>El Campello</option><option>Elche</option><option>Elda</option><option>Mutxamel</option><option>Novelda</option><option>Petrer</option><option>San Juan de Alicante</option><option>San Vicente del Raspeig</option><option>Santa Pola</option><option>Torrevieja</option><option>Villajoyosa</option>
+            <option value="Otra" data-i18n="other">Otra (indícala en comentarios)</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <div class="field"><label for="date" data-i18n="date">Fecha</label><input id="date" type="date" required></div>
+          <div class="field"><label for="time" id="time-l">Hora de recogida</label><input id="time" type="time" required></div>
+        </div>
+        <div class="field" id="f-flight" hidden><label for="flight" data-i18n="flight">Nº de vuelo</label><input id="flight" type="text" placeholder="FR1234" autocomplete="off" style="text-transform:uppercase"></div>
+        <div class="field"><label for="addr" id="addr-l">Dirección de recogida</label><input id="addr" type="text" autocomplete="street-address"></div>
+        <div class="field" id="f-dest"><label for="dest" data-i18n="dest">Destino</label><input id="dest" type="text"></div>
+        <div class="row">
+          <div class="field"><label for="pax" data-i18n="pax">Pasajeros</label><select id="pax"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+          <div class="field"><label for="bags" data-i18n="bags">Maletas</label><select id="bags"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+        </div>
+        <label class="check"><input type="checkbox" id="child"><span data-i18n="child">Necesito silla infantil</span></label>
+        <div class="row">
+          <div class="field"><label for="name" data-i18n="name">Nombre y apellidos</label><input id="name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="tel" data-i18n="tel">Tu teléfono</label><input id="tel" type="tel" autocomplete="tel" placeholder="+34 6…"></div>
+        </div>
+        <div class="field" id="f-dni" hidden><label for="dni" data-i18n="dni">DNI / Pasaporte</label><input id="dni" type="text" autocomplete="off" style="text-transform:uppercase"><span class="hint" data-i18n="dniHint">Obligatorio para recogerte en el aeropuerto.</span></div>
+        <div class="field"><label for="notes" data-i18n="notes">Comentarios (opcional)</label><textarea id="notes"></textarea></div>
+        <div class="err" id="err" hidden></div>
+        <button class="btn btn-blue" type="submit"><span data-i18n="send">Enviar reserva por WhatsApp</span></button>
+        <p class="hint"><span data-i18n="hint">La reserva queda confirmada cuando te contestamos.</span> <a href="privacidad.html" data-i18n="privLink">Política de privacidad</a></p>
+        <div class="result" id="result" hidden>
+          <strong><span data-i18n="ready">Reserva preparada</span> · <span class="ref" id="ref"></span></strong>
+          <pre id="msg"></pre>
+          <div class="acts">
+            <a class="btn btn-wa" id="wa-link" href="#" target="_blank" rel="noopener" data-i18n="openWa">Enviar por WhatsApp</a>
+            <button class="btn btn-line" type="button" id="copy" data-i18n="copy">Copiar</button>
+          </div>
+          <span class="hint"><span data-i18n="manual">Si WhatsApp no se abre, copia el mensaje y envíalo al</span> <span class="phone js-phone">637 220 053</span>.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <span class="kicker" data-i18n="svcKicker">Servicios</span>
+    <h2 class="h2" data-i18n="svcTitle">Taxi para lo que necesites en Alicante</h2>
+    <div class="tiles">
+      <div class="tile"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span>
+        <h3 data-i18n="s1t">Por la ciudad</h3><p data-i18n="s1p">Al médico, a la estación, a cenar o a casa después de una noche de fiesta. Recogemos en cualquier punto de Alicante.</p>
+        <button type="button" data-pick="city" data-i18n="bookIt">Reservar →</button></div>
+      <div class="tile"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></span>
+        <h3 data-i18n="s2t">Aeropuerto Alicante-Elche</h3><p data-i18n="s2p">Te esperamos en llegadas aunque tu vuelo se retrase, o te llevamos a tiempo para tu salida, también de madrugada con reserva.</p>
+        <button type="button" data-pick="from" data-i18n="bookIt">Reservar →</button></div>
+      <div class="tile"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <h3 data-i18n="s3t">A toda la provincia</h3><p data-i18n="s3p">Desde Alicante a Benidorm, Elche, Elda, Villajoyosa, Torrevieja, Alcoy y cualquier otra ciudad.</p>
+        <button type="button" data-pick="prov" data-i18n="bookIt">Reservar →</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap zone">
+    <div>
+      <span class="kicker" data-i18n="zKicker">Aeropuerto</span>
+      <h2 class="h2" data-i18n="zTitle">Traslados al aeropuerto</h2>
+      <p class="intro" data-i18n="zIntro">Hacemos traslados entre el aeropuerto de Alicante-Elche Miguel Hernández y estos municipios, que forman el área de prestación conjunta del taxi de Alicante:</p>
+      <div class="chips"><span class="chip">Alicante</span><span class="chip">Playa de San Juan</span><span class="chip">San Juan de Alicante</span><span class="chip">San Vicente del Raspeig</span><span class="chip">Mutxamel</span><span class="chip">El Campello</span></div>
+    </div>
+    <div class="board" aria-label="Tiempos aproximados">
+      <div class="board-head"><span data-i18n="bTitle">Trayectos</span><span>ALC</span></div>
+      <div class="board-scroll"><table>
+        <thead><tr><th data-i18n="thFrom">Desde</th><th data-i18n="thTo">Hasta</th><th data-i18n="thTime">Aprox.</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="ap">Aeropuerto</td><td class="d">Alicante centro</td><td>20 min</td></tr>
+          <tr><td data-i18n="ap">Aeropuerto</td><td class="d">Playa de San Juan</td><td>25 min</td></tr>
+          <tr><td data-i18n="ap">Aeropuerto</td><td class="d">San Vicente del Raspeig</td><td>20 min</td></tr>
+          <tr><td data-i18n="ap">Aeropuerto</td><td class="d">El Campello</td><td>30 min</td></tr>
+        </tbody></table></div>
+      <div class="board-note" data-i18n="bNote">Tiempos orientativos sin tráfico. Precio según la tarifa oficial del taxi.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <span class="kicker" data-i18n="pKicker">Provincia</span>
+    <h2 class="h2" data-i18n="pTitle">Viajes desde Alicante</h2>
+    <p class="intro" data-i18n="pIntro">Te llevamos desde Alicante a cualquier ciudad de la provincia. Toca una ciudad para reservar.</p>
+    <div class="towns">
+      <button type="button" data-city="San Vicente del Raspeig"><b>San Vicente del Raspeig</b><span>15 min</span></button>
+      <button type="button" data-city="El Campello"><b>El Campello</b><span>20 min</span></button>
+      <button type="button" data-city="Elche"><b>Elche</b><span>30 min</span></button>
+      <button type="button" data-city="Santa Pola"><b>Santa Pola</b><span>30 min</span></button>
+      <button type="button" data-city="Novelda"><b>Novelda</b><span>30 min</span></button>
+      <button type="button" data-city="Villajoyosa"><b>Villajoyosa</b><span>35 min</span></button>
+      <button type="button" data-city="Elda"><b>Elda</b><span>40 min</span></button>
+      <button type="button" data-city="Petrer"><b>Petrer</b><span>40 min</span></button>
+      <button type="button" data-city="Benidorm"><b>Benidorm</b><span>45 min</span></button>
+      <button type="button" data-city="Alcoy"><b>Alcoy</b><span>50 min</span></button>
+      <button type="button" data-city="Torrevieja"><b>Torrevieja</b><span>50 min</span></button>
+      <button type="button" data-city="Altea"><b>Altea</b><span>55 min</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <span class="kicker" data-i18n="hKicker">Cómo funciona</span>
+    <h2 class="h2" data-i18n="hTitle">Reservar es muy fácil</h2>
+    <ol class="steps">
+      <li><b data-i18n="st1">Llama o rellena la reserva</b><span data-i18n="sp1">El formulario prepara un WhatsApp con todos los datos del viaje.</span></li>
+      <li><b data-i18n="st2">Te confirmamos</b><span data-i18n="sp2">Te respondemos por WhatsApp con la confirmación y el número de reserva.</span></li>
+      <li><b data-i18n="st3">Te recogemos a la hora</b><span data-i18n="sp3">En tu puerta o en la salida de llegadas del aeropuerto. Pagas al terminar el viaje.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <span class="kicker">FAQ</span>
+    <h2 class="h2" data-i18n="fTitle">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary data-i18n="q1">¿Cuánto cuesta el taxi?</summary><p data-i18n="a1">Aplicamos la tarifa oficial del taxi, con taxímetro: urbana dentro de Alicante e interurbana en los viajes a otras ciudades. Si quieres una estimación, pregúntanos al reservar.</p></details>
+      <details><summary data-i18n="q2">¿Con cuánta antelación tengo que reservar?</summary><p data-i18n="a2">Para el aeropuerto y los viajes de madrugada, mejor con al menos un día de antelación. Para viajes por la ciudad, llámanos y te decimos si podemos ir en ese momento.</p></details>
+      <details><summary data-i18n="q3">¿Dónde nos encontramos en el aeropuerto?</summary><p data-i18n="a3">En la salida de llegadas de la terminal. Te escribimos por WhatsApp cuando aterrices.</p></details>
+      <details><summary data-i18n="q4">¿Qué pasa si mi vuelo se retrasa?</summary><p data-i18n="a4">Seguimos tu vuelo con el número que nos das y ajustamos la recogida a la hora real de llegada.</p></details>
+      <details><summary data-i18n="q5">¿A qué municipios vais desde el aeropuerto?</summary><p data-i18n="a5">Desde el aeropuerto te llevamos a Alicante, Playa de San Juan, San Juan de Alicante, San Vicente del Raspeig, Mutxamel y El Campello, y al aeropuerto te recogemos en esos mismos municipios. Los viajes a otras ciudades salen desde Alicante.</p></details>
+      <details><summary data-i18n="q6">¿Por qué pedís el DNI o pasaporte?</summary><p data-i18n="a6">Solo en las recogidas en el aeropuerto, para identificar al pasajero. Lo usamos únicamente para gestionar tu reserva.</p></details>
+      <details><summary data-i18n="q7">¿Cómo puedo pagar?</summary><p data-i18n="a7">Al terminar el viaje, en efectivo o con tarjeta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2 data-i18n="ctaTitle">¿Necesitas un taxi en Alicante?</h2>
+    <div class="ctas" style="margin:0">
+      <a class="btn btn-white js-tel" href="tel:+34637220053"><span data-i18n="callNow">Llamar ahora</span></a>
+      <a class="btn btn-ghost" href="#reservar" data-i18n="bookCta">Reservar</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Taxi Alicante Aeropuerto</strong>
+    <span><span data-i18n="phoneLbl">Teléfono y WhatsApp:</span> <span class="phone js-phone">637 220 053</span></span>
+    <span data-i18n="fLegal">Servicio prestado por taxi con licencia municipal de Alicante.</span>
+    <a href="privacidad.html" data-i18n="privLink">Política de privacidad</a>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-blue js-tel" href="tel:+34637220053" data-i18n="call">Llamar</a>
+  <a class="btn btn-wa" href="#reservar" data-i18n="bookCta">Reservar</a>
+</div>
+
+<script>
+/* ===== Datos de contacto ===== */
+const CONFIG = { phoneDisplay: "637 220 053", phoneIntl: "34637220053" };
+
+const EN = {
+  eyebrow:"Licensed taxi · Alicante", h1a:"Your taxi in Alicante", h1b:"and to the airport",
+  lead:"Rides around the city, transfers to Alicante-Elche airport and trips to Benidorm, Elche and the whole province. Call us or book in a minute on WhatsApp.",
+  callNow:"Call now", call:"Call", phoneLbl:"Phone & WhatsApp:", bookCta:"Book",
+  t1:"Licensed taxi with meter", t2:"We track your flight", t3:"Confirmation on WhatsApp", t4:"Pay in the taxi: cash or card",
+  bookTitle:"Book your taxi", bookSub:"Fill in the details and the booking reaches us on WhatsApp. We reply to confirm it.",
+  svcCity:"Around Alicante", svcFrom:"From airport", svcTo:"To airport", svcProv:"Other town",
+  pickZone:"Choose the town", city:"Destination town", pickCity:"Choose a town", other:"Other (add it in comments)",
+  date:"Date", flight:"Flight number", dest:"Destination", pax:"Passengers", bags:"Suitcases", child:"I need a child seat",
+  name:"Full name", tel:"Your phone", dni:"ID card / Passport", dniHint:"Required for airport pick-ups.", notes:"Comments (optional)",
+  send:"Send booking on WhatsApp", hint:"Your booking is confirmed once we reply.", privLink:"Privacy policy",
+  ready:"Booking ready", openWa:"Send on WhatsApp", copy:"Copy", copied:"Copied", manual:"If WhatsApp doesn't open, copy the message and send it to",
+  svcKicker:"Services", svcTitle:"A taxi for whatever you need in Alicante",
+  s1t:"Around the city", s1p:"To the doctor, the station, dinner or home after a night out. We pick you up anywhere in Alicante.",
+  s2t:"Alicante-Elche airport", s2p:"We wait at arrivals even if your flight is late, or get you there on time for departure, early mornings included with a booking.",
+  s3t:"The whole province", s3p:"From Alicante to Benidorm, Elche, Elda, Villajoyosa, Torrevieja, Alcoy and any other town.", bookIt:"Book →",
+  zKicker:"Airport", zTitle:"Airport transfers", zIntro:"We drive between Alicante-Elche Miguel Hernández airport and these towns, which make up the Alicante taxi joint service area:",
+  bTitle:"Routes", thFrom:"From", thTo:"To", thTime:"Approx.", ap:"Airport", bNote:"Approximate times without traffic. Official taxi fare.",
+  pKicker:"Province", pTitle:"Rides from Alicante", pIntro:"We take you from Alicante to any town in the province. Tap a town to book.",
+  hKicker:"How it works", hTitle:"Booking is easy",
+  st1:"Call or fill in the booking", sp1:"The form writes a WhatsApp message with all your ride details.",
+  st2:"We confirm", sp2:"We reply on WhatsApp with the confirmation and booking number.",
+  st3:"We pick you up on time", sp3:"At your door or at the airport arrivals exit. You pay at the end of the ride.",
+  fTitle:"Frequently asked questions",
+  q1:"How much does the taxi cost?", a1:"We charge the official taxi fare by meter: urban inside Alicante and interurban for rides to other towns. Ask us for an estimate when you book.",
+  q2:"How far ahead should I book?", a2:"For the airport and early-morning rides, ideally at least a day before. For rides around the city, call us and we'll tell you if we can come right away.",
+  q3:"Where do we meet at the airport?", a3:"At the arrivals exit of the terminal. We'll message you on WhatsApp when you land.",
+  q4:"What if my flight is delayed?", a4:"We track your flight number and adjust the pick-up to your real arrival time.",
+  q5:"Which towns do you serve from the airport?", a5:"From the airport we take you to Alicante, San Juan Beach, San Juan de Alicante, San Vicente del Raspeig, Mutxamel and El Campello, and we pick you up in those same towns to go to the airport. Rides to other towns leave from Alicante.",
+  q6:"Why do you ask for ID or passport?", a6:"Only for airport pick-ups, to identify the passenger. We only use it to manage your booking.",
+  q7:"How can I pay?", a7:"At the end of the ride, in cash or by card.",
+  ctaTitle:"Need a taxi in Alicante?", fLegal:"Service provided by a taxi licensed by the city of Alicante."
+};
+const ES = {};
+const DYN = {
+  es:{zoneFrom:"Municipio de destino", zoneTo:"Municipio de recogida", zoneCity:"Municipio",
+      hintFrom:"Desde el aeropuerto solo podemos llevarte a estos municipios (área de prestación conjunta del taxi de Alicante).",
+      hintTo:"Para ir al aeropuerto te recogemos en cualquiera de estos municipios.", hintCity:"",
+      timeFrom:"Hora de llegada del vuelo", timeOther:"Hora de recogida",
+      addrFrom:"Dirección de destino", addrOther:"Dirección de recogida", addrProv:"Dirección de recogida en Alicante",
+      errReq:"Rellena la fecha, la hora, la dirección y tu nombre.", errZone:"Elige el municipio.", errCity:"Elige la ciudad de destino.",
+      errDni:"Para recogerte en el aeropuerto necesitamos tu DNI o pasaporte.", copy:"Copiar", copied:"Copiado"},
+  en:{zoneFrom:"Destination town", zoneTo:"Pick-up town", zoneCity:"Town",
+      hintFrom:"From the airport we can only take you to these towns (Alicante taxi joint service area).",
+      hintTo:"For rides to the airport we pick you up in any of these towns.", hintCity:"",
+      timeFrom:"Flight arrival time", timeOther:"Pick-up time",
+      addrFrom:"Drop-off address", addrOther:"Pick-up address", addrProv:"Pick-up address in Alicante",
+      errReq:"Please fill in the date, time, address and your name.", errZone:"Choose the town.", errCity:"Choose the destination town.",
+      errDni:"For airport pick-ups we need your ID or passport number.", copy:"Copy", copied:"Copied"}
+};
+document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n; if(!(k in ES)) ES[k]=el.textContent.trim();});
+
+let lang="es";
+try{const s=localStorage.getItem("lang"); if(s==="es"||s==="en") lang=s; else if(!(navigator.language||"es").toLowerCase().startsWith("es")) lang="en";}catch(e){}
+const $=id=>document.getElementById(id);
+const d=k=>DYN[lang][k];
+const svc=()=>document.querySelector('input[name="svc"]:checked').value;
+
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n; el.textContent=(lang==="en"?EN[k]:ES[k])??ES[k];});
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  sync();
+  try{localStorage.setItem("lang",lang);}catch(e){}
+}
+function sync(){
+  const s=svc(), from=s==="from", to=s==="to", prov=s==="prov", city=s==="city";
+  $("f-zone").hidden=prov; $("f-city").hidden=!prov;
+  $("f-flight").hidden=!(from||to); $("f-dni").hidden=!from; $("f-dest").hidden=!city;
+  $("zone-l").textContent=d(from?"zoneFrom":to?"zoneTo":"zoneCity");
+  $("zone-h").textContent=d(from?"hintFrom":to?"hintTo":"hintCity"); $("zone-h").hidden=city;
+  $("time-l").textContent=d(from?"timeFrom":"timeOther");
+  $("addr-l").textContent=d(from?"addrFrom":prov?"addrProv":"addrOther");
+}
+function goBook(){ $("reservar").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"}); }
+
+document.querySelectorAll(".js-phone").forEach(el=>el.textContent=CONFIG.phoneDisplay);
+document.querySelectorAll(".js-tel").forEach(el=>el.href="tel:+"+CONFIG.phoneIntl);
+document.querySelectorAll(".js-wa").forEach(el=>el.href="https://wa.me/"+CONFIG.phoneIntl);
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;applyLang();}));
+document.querySelectorAll('input[name="svc"]').forEach(r=>r.addEventListener("change",sync));
+document.querySelectorAll("[data-pick]").forEach(b=>b.addEventListener("click",()=>{$("svc-"+b.dataset.pick).checked=true;sync();goBook();}));
+document.querySelectorAll("[data-city]").forEach(b=>b.addEventListener("click",()=>{$("svc-prov").checked=true;$("city").value=b.dataset.city;sync();goBook();}));
+(function(){const t=new Date(Date.now()+864e5);$("date").value=t.toISOString().slice(0,10);})();
+
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim(), s=svc(), en=lang==="en";
+  const fail=k=>{$("err").textContent=d(k);$("err").hidden=false;};
+  if(!v("date")||!v("time")||!v("addr")||!v("name")) return fail("errReq");
+  if(s!=="prov"&&!v("zone")) return fail("errZone");
+  if(s==="prov"&&!v("city")) return fail("errCity");
+  if(s==="from"&&!v("dni")) return fail("errDni");
+  $("err").hidden=true;
+  const [y,m,dd]=v("date").split("-");
+  const ref="TA-"+dd+m+"-"+String(Math.floor(1000+Math.random()*9000));
+  const ap=en?"Airport":"Aeropuerto";
+  const route = s==="from"?`${ap} → ${v("zone")}` : s==="to"?`${v("zone")} → ${ap}` : s==="prov"?`Alicante → ${v("city")==="Otra"?(en?"other town":"otra ciudad"):v("city")}` : `${en?"Ride in":"Viaje en"} ${v("zone")}`;
+  const L=en?{hi:"Hello, I'd like to book a taxi",ref:"Ref",date:"Date",time:s==="from"?"Flight arrival":"Pick-up time",flight:"Flight",pick:s==="from"?"Drop-off address":"Pick-up address",dest:"Destination",pax:"Passengers",bags:"Suitcases",child:"Child seat: yes",name:"Name",dni:"ID / Passport",tel:"Phone",notes:"Notes"}
+             :{hi:"Hola, quiero reservar un taxi",ref:"Ref",date:"Fecha",time:s==="from"?"Llegada del vuelo":"Hora de recogida",flight:"Vuelo",pick:s==="from"?"Dirección de destino":"Dirección de recogida",dest:"Destino",pax:"Pasajeros",bags:"Maletas",child:"Silla infantil: sí",name:"Nombre",dni:"DNI / Pasaporte",tel:"Teléfono",notes:"Comentarios"};
+  const lines=[L.hi+" ("+L.ref+" "+ref+")","","🚕 "+route,`${L.date}: ${dd}/${m}/${y}`,`${L.time}: ${v("time")}`];
+  if((s==="from"||s==="to")&&v("flight")) lines.push(`${L.flight}: ${v("flight").toUpperCase()}`);
+  lines.push(`${L.pick}: ${v("addr")}`);
+  if(s==="city"&&v("dest")) lines.push(`${L.dest}: ${v("dest")}`);
+  lines.push(`${L.pax}: ${v("pax")} · ${L.bags}: ${v("bags")}`);
+  if($("child").checked) lines.push(L.child);
+  lines.push(`${L.name}: ${v("name")}`);
+  if(s==="from") lines.push(`${L.dni}: ${v("dni").toUpperCase()}`);
+  if(v("tel")) lines.push(`${L.tel}: ${v("tel")}`);
+  if(v("notes")) lines.push(`${L.notes}: ${v("notes")}`);
+  const msg=lines.join("\n");
+  $("ref").textContent=ref; $("msg").textContent=msg;
+  $("wa-link").href=`https://wa.me/${CONFIG.phoneIntl}?text=${encodeURIComponent(msg)}`;
+  $("result").hidden=false;
+  $("result").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"});
+});
+$("copy").addEventListener("click",()=>{
+  const b=$("copy"), done=()=>{b.textContent=d("copied");setTimeout(()=>b.textContent=d("copy"),1600);};
+  const fb=()=>{const r=document.createRange();r.selectNodeContents($("msg"));const s=getSelection();s.removeAllRanges();s.addRange(r);};
+  try{navigator.clipboard.writeText($("msg").textContent).then(done,fb);}catch(e){fb();}
+});
+applyLang();
+</script>
+</body>
+</html>
