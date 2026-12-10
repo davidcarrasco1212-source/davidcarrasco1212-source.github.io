@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davidcarrasco1212-source.github.io/sitemap.xml
+Sitemap: https://taxi-alicante-aeropuerto.es/sitemap.xml
