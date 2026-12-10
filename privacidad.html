@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidad · Taxi Alicante Aeropuerto</title>
+<meta name="robots" content="noindex, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: same signage header as the landing, then one readable legal column. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --fg:#0c1a33; --muted:#566476; --line:#d9e0e8;
+  --board:#1450d2; --board-fg:#f3f6f9; --sign:#ffffff; --sign-ink:#1450d2; --sea:#1450d2; --mark:#e3ecff;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--board)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--sea)}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px;border-radius:4px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--board);color:var(--board-fg)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px;max-width:1040px}
+.back{color:var(--board-fg);text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;margin-right:auto;display:flex;align-items:center;gap:8px}
+.back span{color:var(--sign)}
+.lang{display:flex;border:1px solid #ffffff33;border-radius:6px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:5px 9px;font:600 .8rem var(--mono);color:var(--board-fg);opacity:.65}
+.lang button[aria-pressed="true"]{background:var(--sign);color:var(--sign-ink);opacity:1}
+main{padding-block:36px 56px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1;margin:0;text-wrap:balance}
+.meta{font:500 .8rem var(--mono);color:var(--muted);margin:10px 0 0;letter-spacing:.04em}
+.intro{font-size:1.05rem;margin:22px 0 0;max-width:62ch}
+h2{font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.1;margin:36px 0 10px;letter-spacing:.01em;text-wrap:balance}
+h2 .n{font-family:var(--mono);font-size:.85rem;color:var(--muted);margin-right:8px;vertical-align:.18em}
+p,li{max-width:66ch}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:22px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0}
+dt{font-weight:700;font-size:.9rem;color:var(--muted)}
+dd{margin:0;min-width:0;overflow-wrap:anywhere}
+@media (max-width:480px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:8px}}
+.fill{background:var(--mark);border-radius:3px;padding:0 4px;font-family:var(--mono);font-size:.9em}
+.tbl{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:.93rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="./"><span>←</span> Taxi Alicante Aeropuerto</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= ESPAÑOL ================= -->
+<article lang="es" data-l="es">
+  <h1>Política de privacidad</h1>
+  <p class="meta">Última actualización: 10 de diciembre de 2026</p>
+  <p class="intro">Esta política explica qué datos personales tratamos cuando reservas un taxi a través de esta web, para qué los usamos y qué derechos tienes. Se rige por el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+
+  <h2><span class="n">01</span>Responsable del tratamiento</h2>
+  <div class="card">
+    <dl>
+      <dt>Titular</dt><dd>Titular de la licencia municipal de taxi de Alicante que presta el servicio</dd>
+      <dt>Teléfono</dt><dd>+34 637 220 053</dd>
+    </dl>
+  </div>
+
+  <h2><span class="n">02</span>Qué datos tratamos</h2>
+  <p>Solo los que nos facilitas al reservar:</p>
+  <ul>
+    <li>Nombre y apellidos y teléfono de contacto.</li>
+    <li>DNI, NIE o número de pasaporte, únicamente en las recogidas en el aeropuerto.</li>
+    <li>Datos del viaje: fecha, hora, número de vuelo, direcciones de recogida y destino, número de pasajeros y maletas, necesidad de silla infantil y los comentarios que añadas.</li>
+  </ul>
+  <p>No pedimos datos bancarios: el pago se hace en el taxi.</p>
+
+  <h2><span class="n">03</span>Para qué los usamos y con qué base legal</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Finalidad</th><th>Base jurídica</th></tr></thead>
+      <tbody>
+        <tr><td>Gestionar tu reserva, confirmarla y contactarte sobre el servicio.</td><td>Ejecución del contrato de transporte o aplicación de medidas precontractuales a petición tuya (art. 6.1.b RGPD).</td></tr>
+        <tr><td>Identificar al pasajero en la recogida en el aeropuerto (nombre y documento).</td><td>Ejecución del contrato (art. 6.1.b RGPD).</td></tr>
+        <tr><td>Emitir la factura o el recibo, si lo solicitas.</td><td>Cumplimiento de obligaciones legales fiscales y mercantiles (art. 6.1.c RGPD).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>No usamos tus datos para publicidad ni para elaborar perfiles, y no tomamos decisiones automatizadas.</p>
+
+  <h2><span class="n">04</span>Cómo nos llegan tus datos</h2>
+  <p>Esta web no guarda los datos del formulario en ningún servidor ni usa servicios de reservas externos. Al pulsar el botón, el formulario prepara un mensaje que tú decides enviar a nuestro WhatsApp. A partir de ese momento los datos se transmiten a través de WhatsApp, servicio de WhatsApp Ireland Limited (grupo Meta), que puede tratarlos según su propia política de privacidad, incluidas transferencias fuera del Espacio Económico Europeo con las garantías que prevé el RGPD. Si prefieres no usar WhatsApp, puedes reservar por teléfono.</p>
+
+  <h2><span class="n">05</span>A quién se comunican</h2>
+  <ul>
+    <li>Al conductor y al titular de la licencia de taxi que realiza tu servicio, solo con los datos necesarios para hacerlo.</li>
+    <li>A las administraciones públicas, juzgados o fuerzas de seguridad, cuando una ley lo exija.</li>
+  </ul>
+  <p>No vendemos ni cedemos tus datos a terceros con fines comerciales.</p>
+
+  <h2><span class="n">06</span>Cuánto tiempo los conservamos</h2>
+  <ul>
+    <li><strong>DNI o pasaporte:</strong> se eliminan una vez realizado el servicio.</li>
+    <li><strong>Resto de datos de la reserva:</strong> como máximo 30 días después del servicio, para atender posibles incidencias o reclamaciones.</li>
+    <li><strong>Datos de facturación:</strong> durante los plazos que exige la normativa fiscal y mercantil.</li>
+  </ul>
+
+  <h2><span class="n">07</span>Tus derechos</h2>
+  <p>Puedes ejercer en cualquier momento tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad. Escríbenos por WhatsApp o llámanos al teléfono indicado en el apartado 1 e indica qué derecho quieres ejercer. Podemos pedirte que acredites tu identidad.</p>
+  <p>Si consideras que no hemos tratado bien tus datos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos en <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
+
+  <h2><span class="n">08</span>Menores</h2>
+  <p>Las reservas deben hacerlas personas mayores de 18 años. Si viajan menores, el adulto que reserva es quien nos facilita sus datos y responde de tener autorización para ello.</p>
+
+  <h2><span class="n">09</span>Seguridad</h2>
+  <p>Aplicamos medidas técnicas y organizativas razonables para proteger tus datos frente a pérdida, uso indebido o acceso no autorizado, y limitamos el acceso a las personas que necesitan los datos para prestar el servicio.</p>
+
+  <h2><span class="n">10</span>Cookies y servicios externos</h2>
+  <p>Esta web no utiliza cookies de análisis ni de publicidad. Solo guarda en tu navegador el idioma que eliges, para recordarlo en tu próxima visita. Las tipografías se cargan desde Google Fonts, lo que implica que tu navegador se conecta a servidores de Google y les comunica tu dirección IP.</p>
+
+  <h2><span class="n">11</span>Cambios en esta política</h2>
+  <p>Podemos actualizar esta política si cambia el servicio o la normativa. La fecha de la última actualización aparece al principio de esta página.</p>
+</article>
+
+<!-- ================= ENGLISH ================= -->
+<article lang="en" data-l="en" hidden>
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated: 10 December 2026</p>
+  <p class="intro">This policy explains which personal data we process when you book a taxi through this website, what we use it for and what rights you have. It is governed by Regulation (EU) 2016/679 (GDPR) and Spanish Organic Law 3/2018 (LOPDGDD).</p>
+
+  <h2><span class="n">01</span>Data controller</h2>
+  <div class="card">
+    <dl>
+      <dt>Owner</dt><dd>Holder of the Alicante municipal taxi licence that provides the service</dd>
+      <dt>Phone</dt><dd>+34 637 220 053</dd>
+    </dl>
+  </div>
+
+  <h2><span class="n">02</span>What data we process</h2>
+  <p>Only the data you give us when booking:</p>
+  <ul>
+    <li>Full name and contact phone number.</li>
+    <li>ID card or passport number, for airport pick-ups only.</li>
+    <li>Ride details: date, time, flight number, pick-up and drop-off addresses, number of passengers and suitcases, child seat and any comments you add.</li>
+  </ul>
+  <p>We do not ask for bank details: you pay in the taxi.</p>
+
+  <h2><span class="n">03</span>Purposes and legal basis</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Purpose</th><th>Legal basis</th></tr></thead>
+      <tbody>
+        <tr><td>Managing and confirming your booking and contacting you about the ride.</td><td>Performance of the transport contract or pre-contractual steps at your request (Art. 6(1)(b) GDPR).</td></tr>
+        <tr><td>Identifying the passenger at airport pick-ups (name and ID document).</td><td>Performance of the contract (Art. 6(1)(b) GDPR).</td></tr>
+        <tr><td>Issuing an invoice or receipt, if you ask for one.</td><td>Compliance with tax and commercial legal obligations (Art. 6(1)(c) GDPR).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>We do not use your data for advertising or profiling, and we make no automated decisions.</p>
+
+  <h2><span class="n">04</span>How your data reaches us</h2>
+  <p>This website does not store form data on any server. When you press the button, the form prepares a message that you choose to send to our WhatsApp. From then on the data travels through WhatsApp, a service of WhatsApp Ireland Limited (Meta group), which may process it under its own privacy policy, including transfers outside the European Economic Area with the safeguards set out in the GDPR. If you prefer not to use WhatsApp, you can book by phone.</p>
+
+  <h2><span class="n">05</span>Who we share it with</h2>
+  <ul>
+    <li>The driver and the taxi licence holder who carry out your ride, with only the data needed to do so.</li>
+    <li>Public authorities, courts or police, when the law requires it.</li>
+  </ul>
+  <p>We do not sell or share your data with third parties for commercial purposes.</p>
+
+  <h2><span class="n">06</span>How long we keep it</h2>
+  <ul>
+    <li><strong>ID or passport number:</strong> deleted once the ride has taken place.</li>
+    <li><strong>Other booking data:</strong> up to 30 days after the ride, to handle any incidents or complaints.</li>
+    <li><strong>Invoicing data:</strong> for the periods required by tax and commercial law.</li>
+  </ul>
+
+  <h2><span class="n">07</span>Your rights</h2>
+  <p>You can exercise your rights of access, rectification, erasure, objection, restriction of processing and data portability at any time. Message us on WhatsApp or call the phone number in section 1 and tell us which right you want to exercise. We may ask you to prove your identity.</p>
+  <p>If you believe we have not handled your data properly, you can file a complaint with the Spanish Data Protection Agency at <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
+
+  <h2><span class="n">08</span>Minors</h2>
+  <p>Bookings must be made by people aged 18 or over. If minors travel, the adult who books provides their data and confirms they are authorised to do so.</p>
+
+  <h2><span class="n">09</span>Security</h2>
+  <p>We apply reasonable technical and organisational measures to protect your data against loss, misuse or unauthorised access, and only the people who need it to provide the ride can access it.</p>
+
+  <h2><span class="n">10</span>Cookies and external services</h2>
+  <p>This website does not use analytics or advertising cookies. It only stores your chosen language in your browser so it is remembered next time. Fonts load from Google Fonts, which means your browser connects to Google's servers and shares your IP address with them.</p>
+
+  <h2><span class="n">11</span>Changes to this policy</h2>
+  <p>We may update this policy if the service or the law changes. The date of the last update is shown at the top of this page.</p>
+</article>
+</main>
+
+<footer><div class="wrap">Taxi Alicante Aeropuerto · +34 637 220 053</div></footer>
+
+<script>
+(function(){
+  let lang="es";
+  try{const s=localStorage.getItem("lang"); if(s) lang=s; else if(!(navigator.language||"es").startsWith("es")) lang="en";}catch(e){}
+  function apply(){
+    document.documentElement.lang=lang;
+    document.querySelectorAll("[data-l]").forEach(a=>a.hidden=a.dataset.l!==lang);
+    document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+    try{localStorage.setItem("lang",lang);}catch(e){}
+  }
+  document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;apply();}));
+  apply();
+})();
+</script>
+</body>
+</html>
