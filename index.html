@@ -17,6 +17,13 @@
 <meta name="geo.region" content="ES-A">
 <meta name="geo.placename" content="Alicante">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231450d2'/%3E%3Cpath d='M7 19l2-6a2 2 0 0 1 2-1.4h10a2 2 0 0 1 2 1.4l2 6v4h-3v-2H10v2H7z' fill='%23fff'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://taxi-alicante-aeropuerto.es/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="es" href="https://taxi-alicante-aeropuerto.es/">
+<link rel="alternate" hreflang="en" href="https://taxi-alicante-aeropuerto.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://taxi-alicante-aeropuerto.es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
@@ -185,6 +192,13 @@ footer a{color:#9cbcff}
   footer{padding-bottom:76px}
 }
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .12s,background .15s}.btn:active{transform:scale(.98)}}
+.routes{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:22px}
+.routes a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:700}
+.routes a span{display:block;font:500 .82rem var(--mono);color:var(--muted);margin-top:3px}
+.routes a:hover{border-color:var(--blue)}
+.route p{max-width:62ch;color:var(--muted);font-size:1.04rem;margin:12px 0 0}
+.route .chips{margin-top:16px}
+.back-home{display:inline-block;margin-top:18px;font-weight:700}
 </style>
 </head>
 <body>
@@ -344,6 +358,22 @@ footer a{color:#9cbcff}
       <button type="button" data-city="Torrevieja"><b>Torrevieja</b><span>50 min</span></button>
       <button type="button" data-city="Altea"><b>Altea</b><span>55 min</span></button>
     </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <span class="kicker">Trayectos</span>
+    <h2 class="h2">Trayectos más reservados</h2>
+    <nav class="routes">
+      <a href="taxi-aeropuerto-alicante.html">Aeropuerto ↔ Alicante centro<span>12 km · 20 min aprox.</span></a>
+      <a href="taxi-aeropuerto-playa-san-juan.html">Aeropuerto ↔ Playa de San Juan<span>20 km · 25 min aprox.</span></a>
+      <a href="taxi-aeropuerto-san-vicente.html">Aeropuerto ↔ San Vicente y Universidad<span>17 km · 20 min aprox.</span></a>
+      <a href="taxi-aeropuerto-el-campello.html">Aeropuerto ↔ El Campello y Mutxamel<span>27 km · 30 min aprox.</span></a>
+      <a href="taxi-alicante-benidorm.html">Alicante → Benidorm<span>45 km · 45 min aprox.</span></a>
+      <a href="taxi-alicante-elche.html">Alicante → Elche<span>24 km · 30 min aprox.</span></a>
+      <a href="taxi-alicante-torrevieja.html">Alicante → Torrevieja<span>50 km · 50 min aprox.</span></a>
+    </nav>
   </div>
 </section>
 

@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://taxi-alicante-aeropuerto.es/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://taxi-alicante-aeropuerto.es/privacidad.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/en/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-aeropuerto-alicante</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-aeropuerto-playa-san-juan</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-aeropuerto-san-vicente</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-aeropuerto-el-campello</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-alicante-benidorm</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-alicante-elche</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://taxi-alicante-aeropuerto.es/taxi-alicante-torrevieja</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
