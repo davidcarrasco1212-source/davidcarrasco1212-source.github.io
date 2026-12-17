@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página no encontrada · Taxi Alicante Aeropuerto</title>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<style>
+/* Layout: same signage header as the landing, then one readable legal column. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --fg:#0c1a33; --muted:#566476; --line:#d9e0e8;
+  --board:#1450d2; --board-fg:#f3f6f9; --sign:#ffffff; --sign-ink:#1450d2; --sea:#1450d2; --mark:#e3ecff;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--board)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--sea)}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px;border-radius:4px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--board);color:var(--board-fg)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px;max-width:1040px}
+.back{color:var(--board-fg);text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;margin-right:auto;display:flex;align-items:center;gap:8px}
+.back span{color:var(--sign)}
+.lang{display:flex;border:1px solid #ffffff33;border-radius:6px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:5px 9px;font:600 .8rem var(--mono);color:var(--board-fg);opacity:.65}
+.lang button[aria-pressed="true"]{background:var(--sign);color:var(--sign-ink);opacity:1}
+main{padding-block:36px 56px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1;margin:0;text-wrap:balance}
+.meta{font:500 .8rem var(--mono);color:var(--muted);margin:10px 0 0;letter-spacing:.04em}
+.intro{font-size:1.05rem;margin:22px 0 0;max-width:62ch}
+h2{font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.1;margin:36px 0 10px;letter-spacing:.01em;text-wrap:balance}
+h2 .n{font-family:var(--mono);font-size:.85rem;color:var(--muted);margin-right:8px;vertical-align:.18em}
+p,li{max-width:66ch}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:22px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0}
+dt{font-weight:700;font-size:.9rem;color:var(--muted)}
+dd{margin:0;min-width:0;overflow-wrap:anywhere}
+@media (max-width:480px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:8px}}
+.fill{background:var(--mark);border-radius:3px;padding:0 4px;font-family:var(--mono);font-size:.9em}
+.tbl{overflow-x:auto;margin-top:10px}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:.93rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="/"><span>←</span> Taxi Alicante Aeropuerto</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Esta página no existe</h1>
+  <p class="intro">Puede que el enlace esté mal escrito o que la página se haya movido. Si necesitas un taxi, llámanos o escríbenos por WhatsApp al <strong>637 220 053</strong>.</p>
+  <p class="intro"><a href="/">Ir a la página principal</a> · <a href="tel:+34637220053">Llamar ahora</a> · <a href="https://wa.me/34637220053">WhatsApp</a></p>
+  <p class="intro" lang="en">This page does not exist. <a href="/en/">Go to the English homepage</a>.</p>
+</main>
+
+<footer><div class="wrap">Taxi Alicante Aeropuerto · +34 637 220 053 · <a href="/aviso-legal.html">Aviso legal y condiciones</a></div></footer>
+
+</body>
+</html>
