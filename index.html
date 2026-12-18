@@ -123,6 +123,7 @@ form{display:grid;gap:14px}
 .ref{font:700 .9rem var(--mono);color:var(--blue-deep)}
 
 /* sections */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}.gal img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}@media (max-width:680px){.gal{grid-template-columns:1fr 1fr}.gal img:last-child{grid-column:1/-1;aspect-ratio:4/3}}
 section.band{padding-block:64px}
 section.band.alt{background:var(--soft);border-block:1px solid var(--line)}
 .kicker{font:700 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
@@ -389,6 +390,19 @@ footer a{color:#9cbcff}
 
 <section class="band">
   <div class="wrap">
+    <span class="kicker" data-i18n="gKicker">Nuestro taxi</span>
+    <h2 class="h2" data-i18n="gTitle">Un coche cómodo y eléctrico</h2>
+    <p class="lead" data-i18n="gText">Viajas en un Škoda Enyaq 100% eléctrico, amplio, silencioso y con sitio para las maletas.</p>
+    <div class="gal">
+      <img src="/img/taxi-alicante-skoda-enyaq.jpg" alt="Taxi Škoda Enyaq blanco de Taxi Alicante Aeropuerto, vista trasera" width="675" height="1200" loading="lazy" decoding="async">
+      <img src="/img/taxi-alicante-lateral.jpg" alt="Lateral del taxi con el distintivo del área de Alicante" width="675" height="1200" loading="lazy" decoding="async">
+      <img src="/img/taxi-alicante-electrico.jpg" alt="Taxi eléctrico aparcado en Alicante" width="900" height="1200" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
     <span class="kicker">FAQ</span>
     <h2 class="h2" data-i18n="fTitle">Preguntas frecuentes</h2>
     <div class="faq">
@@ -456,6 +470,9 @@ const EN = {
   st1:"Call or fill in the booking", sp1:"The form writes a WhatsApp message with all your ride details.",
   st2:"We confirm", sp2:"We reply on WhatsApp with the confirmation and booking number.",
   st3:"We pick you up on time", sp3:"At your door or at the airport arrivals exit. You pay at the end of the ride.",
+  gKicker:"Our taxi",
+  gTitle:"A comfortable electric car",
+  gText:"You travel in a fully electric Škoda Enyaq: roomy, quiet and with space for your luggage.",
   fTitle:"Frequently asked questions",
   q1:"How much does the taxi cost?", a1:"We charge the official taxi fare by meter: urban inside Alicante and interurban for rides to other towns. Ask us for an estimate when you book.",
   q2:"How far ahead should I book?", a2:"For the airport and early-morning rides, ideally at least a day before. For rides around the city, call us and we'll tell you if we can come right away.",
