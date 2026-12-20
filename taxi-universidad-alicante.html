@@ -318,7 +318,7 @@ footer :focus-visible{outline-color:#fff}
       <p class="bub out"><span data-i18n="demoOut">Hola, quiero reservar un taxi (Ref TA-1912-4821)
 🚕 Playa de San Juan → Aeropuerto
 Fecha: 19/12 · Recogida: 05:15
-Vuelo: FR1234 · 2 pasajeros, 2 maletas</span><time>22:41</time></p>
+2 pasajeros, 2 maletas</span><time>22:41</time></p>
       <p class="bub in"><span data-i18n="demoIn">Reserva confirmada ✅ Mañana a las 05:15 en tu puerta.</span><time>22:43</time></p>
     </div>
   </div>
@@ -576,7 +576,7 @@ const EN = {
   hTitle:"Booking in one WhatsApp",
   howText:"Choose your ride, fill in the details and WhatsApp opens with the message ready. We reply to confirm. No apps, no call centres.",
   demoLbl:"Example",
-  demoOut:"Hello, I'd like to book a taxi (Ref TA-1912-4821)\n🚕 San Juan Beach → Airport\nDate: 19/12 · Pick-up: 05:15\nFlight: FR1234 · 2 passengers, 2 suitcases",
+  demoOut:"Hello, I'd like to book a taxi (Ref TA-1912-4821)\n🚕 San Juan Beach → Airport\nDate: 19/12 · Pick-up: 05:15\n2 passengers, 2 suitcases",
   demoIn:"Booking confirmed ✅ Tomorrow at 05:15 at your door.",
   pTitle2:"Prices from",
   pIntro2:"Official rates with taximeter. Tap a route for details (pages in Spanish).",
@@ -632,7 +632,7 @@ function applyLang(){
 function sync(){
   const s=svc(), from=s==="from", to=s==="to", prov=s==="prov", city=s==="city";
   $("f-zone").hidden=prov; $("f-city").hidden=!prov;
-  $("f-flight").hidden=!(from||to); $("f-dni").hidden=!from; $("f-dest").hidden=!city;
+  $("f-flight").hidden=!from; $("f-dni").hidden=!from; $("f-dest").hidden=!city;
   $("zone-l").textContent=d(from?"zoneFrom":to?"zoneTo":"zoneCity");
   $("zone-h").textContent=d(from?"hintFrom":to?"hintTo":"hintCity"); $("zone-h").hidden=city;
   $("time-l").textContent=d(from?"timeFrom":"timeOther");
@@ -665,7 +665,7 @@ $("f").addEventListener("submit",e=>{
   const L=en?{hi:"Hello, I'd like to book a taxi",ref:"Ref",date:"Date",time:s==="from"?"Flight arrival":"Pick-up time",flight:"Flight",pick:s==="from"?"Drop-off address":"Pick-up address",dest:"Destination",pax:"Passengers",bags:"Suitcases",child:"Child seat: yes",name:"Name",dni:"ID / Passport",tel:"Phone",notes:"Notes"}
              :{hi:"Hola, quiero reservar un taxi",ref:"Ref",date:"Fecha",time:s==="from"?"Llegada del vuelo":"Hora de recogida",flight:"Vuelo",pick:s==="from"?"Dirección de destino":"Dirección de recogida",dest:"Destino",pax:"Pasajeros",bags:"Maletas",child:"Silla infantil: sí",name:"Nombre",dni:"DNI / Pasaporte",tel:"Teléfono",notes:"Comentarios"};
   const lines=[L.hi+" ("+L.ref+" "+ref+")","","🚕 "+route,`${L.date}: ${dd}/${m}/${y}`,`${L.time}: ${v("time")}`];
-  if((s==="from"||s==="to")&&v("flight")) lines.push(`${L.flight}: ${v("flight").toUpperCase()}`);
+  if(s==="from"&&v("flight")) lines.push(`${L.flight}: ${v("flight").toUpperCase()}`);
   lines.push(`${L.pick}: ${v("addr")}`);
   if(s==="city"&&v("dest")) lines.push(`${L.dest}: ${v("dest")}`);
   lines.push(`${L.pax}: ${v("pax")} · ${L.bags}: ${v("bags")}`);
