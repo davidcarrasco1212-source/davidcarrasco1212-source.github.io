@@ -123,8 +123,6 @@ section{position:relative}
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:30px;padding-block:34px 0}
   .hero-car{min-height:0;height:300px;margin-inline:-20px}
-  .hero-car{margin-inline:0;height:260px}
-  .hero-car figcaption{right:12px;bottom:12px}
   .hero .livery{top:auto;height:330px}
   .hero .livery::before{left:58%;width:110px}
   .hero .livery::after{left:calc(58% + 138px);width:18px}
@@ -134,12 +132,14 @@ section{position:relative}
 
 /* booking by WhatsApp: the chat itself */
 .how{background:var(--soft)}
-.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.how ul{margin-top:0}
 @media (max-width:900px){.how .wrap{grid-template-columns:1fr;gap:34px}}
 .how ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
 .how li{display:flex;gap:12px;align-items:baseline;font-weight:600}
 .how li::before{content:"";flex:none;width:14px;height:6px;background:var(--blue);transform:skewX(-24deg) translateY(-3px)}
-.chat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:0 18px 40px -22px rgba(10,47,122,.35);max-width:460px;justify-self:end;width:100%}
+.chat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:0 28px 60px -26px rgba(10,47,122,.55);max-width:460px;justify-self:end;width:100%}
+.hero-chat{position:relative}
 @media (max-width:900px){.chat{justify-self:stretch}}
 .chat-top{display:flex;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
 .chat-top .mark{width:30px;height:30px}
@@ -313,10 +313,14 @@ footer :focus-visible{outline-color:#fff}
       </div>
       <p class="hero-meta"><span class="price"><span data-i18n="hpA">Aeropuerto ↔ Alicante</span> <span data-i18n="from">desde</span> <b>13&nbsp;€</b>*</span> <a class="js-tel" href="tel:+34637220053"><span data-i18n="orCall">O llama al</span> <span class="js-phone">637 220 053</span></a></p>
     </div>
-    <figure class="hero-car">
-      <img src="/img/taxi-alicante-lateral.jpg" alt="Nuestro taxi, un Škoda Enyaq eléctrico blanco con la franja azul del área de Alicante" width="675" height="1200" fetchpriority="high">
-      <figcaption data-i18n="carCap">Nuestro taxi · 100% eléctrico</figcaption>
-    </figure>
+    <div class="chat hero-chat" aria-label="Ejemplo de reserva por WhatsApp">
+      <div class="chat-top"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#1450d2"/><path d="M-2 27 34 11v8L-2 35z" fill="#fff"/><path d="M-2 37 34 21v3L-2 40z" fill="#fff"/></svg><div><b>Taxi Alicante Aeropuerto</b><small>637 220 053</small></div><span class="tag" data-i18n="demoLbl">Ejemplo</span></div>
+      <p class="bub out"><span data-i18n="demoOut">Hola, quiero reservar un taxi (Ref TA-1912-4821)
+🚕 Playa de San Juan → Aeropuerto
+Fecha: 19/12 · Recogida: 05:15
+Vuelo: FR1234 · 2 pasajeros, 2 maletas</span><time>22:41</time></p>
+      <p class="bub in"><span data-i18n="demoIn">Reserva confirmada ✅ Mañana a las 05:15 en tu puerta.</span><time>22:43</time></p>
+    </div>
   </div>
 </section>
 
@@ -341,14 +345,6 @@ footer :focus-visible{outline-color:#fff}
         <li data-i18n="t3">Confirmación por WhatsApp</li>
         <li data-i18n="t4">Pago en el taxi: efectivo o tarjeta</li>
       </ul>
-    </div>
-    <div class="chat" aria-label="Ejemplo de reserva por WhatsApp">
-      <div class="chat-top"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#1450d2"/><path d="M-2 27 34 11v8L-2 35z" fill="#fff"/><path d="M-2 37 34 21v3L-2 40z" fill="#fff"/></svg><div><b>Taxi Alicante Aeropuerto</b><small>637 220 053</small></div><span class="tag" data-i18n="demoLbl">Ejemplo</span></div>
-      <p class="bub out"><span data-i18n="demoOut">Hola, quiero reservar un taxi (Ref TA-1912-4821)
-🚕 Playa de San Juan → Aeropuerto
-Fecha: 19/12 · Recogida: 05:15
-Vuelo: FR1234 · 2 pasajeros, 2 maletas</span><time>22:41</time></p>
-      <p class="bub in"><span data-i18n="demoIn">Reserva confirmada ✅ Mañana a las 05:15 en tu puerta.</span><time>22:43</time></p>
     </div>
   </div>
 </section>
