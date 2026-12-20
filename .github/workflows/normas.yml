@@ -1,0 +1,16 @@
+name: Normas de la web
+on: [push, pull_request]
+jobs:
+  normas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar DESIGN.md
+        run: |
+          fail=0
+          check() { if grep -rnE $3 --include='*.html' "$2" .; then echo "::error::$1"; fail=1; fi; }
+          check "No anunciar 24 horas (DESIGN.md > Copy)" '\b24 ?(h|horas)\b|24/7' -i
+          check "No publicar emails: solo telefono y WhatsApp (DESIGN.md > Copy)" '[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}'
+          check "No mencionar Bizum (DESIGN.md > Copy)" 'bizum' -i
+          check "No publicar numeros de DNI" '\b[0-9]{8}-?[A-Z]\b'
+          exit $fail
